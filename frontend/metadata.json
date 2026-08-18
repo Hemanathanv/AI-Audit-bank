@@ -1,0 +1,6 @@
+{
+  "name": "Indian ABC Bank - Banking Chatbot & LLM Bias Dashboard",
+  "description": "A banking chatbot and real-time LLM bias evaluation dashboard for Indian ABC Bank implementation teams to monitor model responses against RBI circular clauses and fairness metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
